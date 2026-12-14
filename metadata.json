@@ -1,0 +1,8 @@
+{
+  "name": "Saydakhmedov Abdulboriy — Portfolio",
+  "description": "Yosh dasturchi, robototexnika va sun'iy intellekt ishqibozi Saydakhmedov Abdulboriyning shaxsiy portfoliosi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
