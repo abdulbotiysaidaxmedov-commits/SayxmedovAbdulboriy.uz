@@ -88,11 +88,7 @@ export function HeroSection({ onOpenContact }: HeroSectionProps) {
               {PROFILE.fullName}
             </h1>
 
-            <p className="mt-2 font-mono text-xs text-slate-400 sm:text-sm">
-              {PROFILE.roleEn}
-            </p>
-
-            <p className="mt-6 max-w-[62ch] text-base leading-relaxed text-slate-300 sm:text-[17px]">
+            <p className="mt-6 max-w-[62ch] text-base leading-relaxed text-slate-200 sm:text-[17px]">
               {PROFILE.bio}
             </p>
 
@@ -240,19 +236,19 @@ export function HeroSection({ onOpenContact }: HeroSectionProps) {
         </div>
 
         {/* Full-Width 4-Column Focus Strip Below Hero Split */}
-        <div className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-slate-800/90 bg-slate-800/70 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {HERO_METRICS.map((item) => (
             <div
               key={item.label}
-              className="bg-[#0F172A]/95 px-6 py-5 transition-colors hover:bg-slate-900/90"
+              className="glass-card rounded-2xl border border-slate-800/90 p-6 transition-all duration-200 hover:border-sky-400/45 hover:shadow-[0_0_28px_-12px_rgba(56,189,248,0.3)]"
             >
               <p className="font-mono text-lg font-semibold text-sky-400 tabular-nums">
                 {item.value}
               </p>
-              <p className="mt-1 font-display text-sm font-semibold text-white">
+              <p className="mt-1.5 font-display text-sm font-semibold text-white">
                 {item.label}
               </p>
-              <p className="mt-1 text-xs leading-relaxed text-slate-400">
+              <p className="mt-1 text-xs leading-relaxed text-slate-300">
                 {item.detail}
               </p>
             </div>

@@ -69,7 +69,7 @@ export const HERO_METRICS = [
     detail: 'Algoritmlar va kompyuter ko‘rishi',
   },
   {
-    value: 'Web UI',
+    value: 'Veb UI',
     label: 'Prototiplash',
     detail: 'Tezkor va moslashuvchan interfeyslar',
   },
@@ -165,12 +165,12 @@ export const DEFAULT_ACHIEVEMENTS: AchievementItem[] = [
   },
   {
     id: 'ach-2',
-    title: 'Yosh Dasturchilar Olimpiadasi — Diplom',
-    issuer: "Musobaqa nomi (tahrirlash mumkin)",
+    title: "Futbol bo'yicha 3-o'rin — Sovrinli o'rin",
+    issuer: 'Maktab / Mahalliy futbol turniri',
     date: '2025-yil',
-    category: 'Dasturlash · Mukofot',
+    category: "Futbol · Sovrinli o'rin",
     description:
-      "Python algoritmlari va mantiqiy masalalarni tezkor yechish bosqichida yuqori natija ko'rsatgani uchun taqdim etilgan yutuq namunasi.",
+      "Jamoaviy o'yinda faol harakat, tezkor qaror qabul qilish va intizom ko'rsatib, faxrli 3-o'rinni egallagani uchun berilgan yutuq.",
     isEditablePlaceholder: true,
   },
   {

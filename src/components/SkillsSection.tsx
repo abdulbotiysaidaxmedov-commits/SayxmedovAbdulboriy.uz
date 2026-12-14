@@ -45,7 +45,7 @@ export function SkillsSection() {
             <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl [text-wrap:balance]">
               Ko'nikmalar va vositalar
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-slate-300">
+            <p className="mt-3 text-base leading-relaxed text-slate-200">
               Dasturlash, 3D modellashtirish, elektron sxemalar va sun'iy intellekt bo'yicha kundalik foydalaniladigan asosiy platformalar.
             </p>
           </div>
@@ -79,26 +79,26 @@ export function SkillsSection() {
         </div>
 
         {/* Skills Grid */}
-        <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {visibleSkills.map((skill) => (
             <article
               key={skill.id}
-              className="glass-card group flex flex-col justify-between rounded-2xl border border-slate-800/90 p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-400/45"
+              className="glass-card group flex h-full flex-col justify-between rounded-2xl border border-slate-800/90 p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-400/50 hover:shadow-[0_0_32px_-12px_rgba(56,189,248,0.28)]"
             >
               <div>
                 <div className="flex items-start justify-between gap-4">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-sky-400/25 bg-sky-400/10 transition-colors group-hover:border-sky-400/50 group-hover:bg-sky-400/15">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-sky-400/25 bg-sky-400/10 transition-colors group-hover:border-sky-400/50 group-hover:bg-sky-400/15 shrink-0">
                     <SkillIcon iconKey={skill.iconKey} />
                   </div>
-                  <span className="text-xs font-medium text-slate-400">
+                  <span className="text-xs font-medium text-slate-300">
                     {skill.categoryLabel}
                   </span>
                 </div>
 
-                <h3 className="mt-5 font-display text-xl font-semibold text-white">
+                <h3 className="mt-5 font-display text-xl font-semibold tracking-tight text-white">
                   {skill.name}
                 </h3>
-                <p className="mt-1 text-sm font-medium text-sky-400/90">
+                <p className="mt-1 text-sm font-medium text-sky-400">
                   {skill.subtitle}
                 </p>
                 <p className="mt-3 text-sm leading-relaxed text-slate-300">

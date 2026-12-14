@@ -93,7 +93,7 @@ export function ProjectsSection() {
             <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl [text-wrap:balance]">
               Elektronika va dasturlash loyihalari
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-slate-300">
+            <p className="mt-3 text-base leading-relaxed text-slate-200">
               Arduino, ESP32, Tinkercad va Python asosida yaratilgan texnik prototiplar hamda dasturiy yechimlar.
             </p>
           </div>
@@ -132,7 +132,7 @@ export function ProjectsSection() {
             return (
               <article
                 key={project.id}
-                className="glass-card group flex flex-col overflow-hidden rounded-2xl border border-slate-800/90 transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-400/45"
+                className="glass-card group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800/90 transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-400/50 hover:shadow-[0_0_32px_-12px_rgba(56,189,248,0.28)]"
               >
                 <button
                   type="button"
@@ -160,13 +160,13 @@ export function ProjectsSection() {
 
                 <div className="flex flex-1 flex-col justify-between p-6">
                   <div>
-                    <div className="flex items-center gap-2 text-xs font-medium text-slate-400">
+                    <div className="flex items-center gap-2 text-xs font-medium text-slate-300">
                       <span className="text-sky-400">{project.categoryLabel}</span>
                       <span aria-hidden="true">·</span>
                       <span className="font-mono tabular-nums">{project.year}</span>
                     </div>
 
-                    <h3 className="mt-2.5 font-display text-xl font-semibold text-white">
+                    <h3 className="mt-2.5 font-display text-xl font-semibold tracking-tight text-white">
                       {project.title}
                     </h3>
 
@@ -176,7 +176,7 @@ export function ProjectsSection() {
                   </div>
 
                   <div className="mt-6 flex items-center justify-between gap-4 border-t border-slate-800/80 pt-4">
-                    <p className="font-mono text-xs text-slate-400 truncate">
+                    <p className="min-w-0 font-mono text-xs text-slate-300 truncate">
                       {project.tools.join(' · ')}
                     </p>
 
